@@ -1,0 +1,73 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f1e5;--sand:#ecdcc1;--brown:#6b4527;--deep:#3a2414;--gold:#c49a45;--goldl:#e7c87e;--muted:#7a5f48}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Heebo,sans-serif;color:var(--deep);overflow:hidden}
+.c{position:relative;overflow:hidden;background:radial-gradient(900px 600px at 90% 0%,rgba(231,200,126,.55),transparent 60%),linear-gradient(180deg,var(--cream),var(--sand))}
+.photo{position:absolute;background:url(nurit.jpg) center 35%/cover;}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:900;line-height:1.12;color:var(--deep)}
+.eyebrow{display:inline-block;background:rgba(196,154,69,.22);color:var(--brown);font-weight:700;border-radius:99px}
+.sub{color:var(--brown);font-weight:500}
+.facts{display:flex;flex-direction:column;gap:.35em;font-weight:700;color:var(--deep)}
+.facts span{display:flex;align-items:center;gap:.5em}
+.dot{width:.5em;height:.5em;border-radius:50%;background:var(--gold);flex-shrink:0}
+.badge{background:linear-gradient(160deg,var(--brown),var(--deep));color:#fff;border-radius:22px;text-align:center}
+.badge b{display:block;color:var(--goldl);font-family:"Frank Ruhl Libre",serif;font-weight:900}
+.name{font-weight:500;color:var(--muted)}
+/* square */
+.sq{width:1080px;height:1080px}
+.sq .photo{left:0;top:0;width:430px;height:1080px;border-radius:0 0 0 0;box-shadow:inset 0 0 0 0}
+.sq .photo{background-position:68% 40%;-webkit-mask-image:linear-gradient(270deg,#000 75%,transparent)}
+.sq .txt{position:absolute;right:64px;top:80px;width:540px}
+.sq .eyebrow{font-size:28px;padding:8px 22px;margin-bottom:26px}
+.sq h1{font-size:74px;margin-bottom:22px}
+.sq .sub{font-size:34px;margin-bottom:36px;line-height:1.35}
+.sq .facts{font-size:33px;margin-bottom:40px}
+.sq .badge{font-size:28px;padding:20px 26px;display:inline-block}
+.sq .badge b{font-size:46px}
+.sq .name{font-size:25px;margin-top:34px}
+/* vertical */
+.vt{width:1080px;height:1920px}
+.vt .photo{left:0;right:0;top:0;height:880px}
+.vt .photo{-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent)}
+.vt .txt{position:absolute;right:80px;left:80px;top:820px}
+.vt .eyebrow{font-size:34px;padding:10px 28px;margin-bottom:30px}
+.vt h1{font-size:96px;margin-bottom:26px}
+.vt .sub{font-size:44px;margin-bottom:44px;line-height:1.35}
+.vt .facts{font-size:44px;margin-bottom:52px}
+.vt .badge{font-size:36px;padding:26px 34px;display:inline-block}
+.vt .badge b{font-size:60px}
+.vt .name{font-size:32px;margin-top:40px}
+/* profile */
+.pf{width:1080px;height:1080px}.pf .photo{inset:0;background-position:center 30%}
+/* cover */
+.cv{width:1640px;height:856px}
+.cv .photo{left:0;top:0;width:620px;height:856px}
+.cv .photo{-webkit-mask-image:linear-gradient(270deg,#000 75%,transparent)}
+.cv .txt{position:absolute;right:120px;top:0;bottom:0;width:820px;display:flex;flex-direction:column;justify-content:center}
+.cv h1{font-size:84px;margin-bottom:22px}.cv .sub{font-size:40px}
+/* two groups */
+.opts{display:flex;flex-direction:column;gap:14px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-radius:20px;border-right:8px solid var(--gold);box-shadow:0 8px 24px rgba(58,36,20,.12)}
+.opt .w b{display:block;font-weight:800;color:var(--deep)}
+.opt .w span{color:var(--muted);font-weight:500}
+.opt .st{background:linear-gradient(160deg,var(--brown),var(--deep));color:var(--goldl);font-family:"Frank Ruhl Libre",serif;font-weight:900;border-radius:14px;text-align:center;white-space:nowrap}
+.opt .st small{display:block;font-family:Heebo,sans-serif;font-weight:500;color:#fff;opacity:.85}
+.olbl{font-weight:800;color:var(--brown)}
+.sq .olbl{font-size:28px;margin-bottom:14px}.sq .opt{padding:16px 20px}.sq .opt .w b{font-size:31px}.sq .opt .w span{font-size:25px}.sq .opt .st{font-size:38px;padding:8px 16px}.sq .opt .st small{font-size:18px}
+.vt .olbl{font-size:38px;margin-bottom:20px}.vt .opts{gap:22px}.vt .opt{padding:24px 30px}.vt .opt .w b{font-size:44px}.vt .opt .w span{font-size:34px}.vt .opt .st{font-size:54px;padding:12px 24px}.vt .opt .st small{font-size:24px}
+</style></head><body>
+<div id="root"></div>
+<script>
+const f=location.hash.slice(1)||'sq';
+const T={
+ sq:`<div class="c sq"><div class="photo"></div><div class="txt"><span class="eyebrow">מפגשים לנשים · נחלאות</span><h1>החורף איתנו,<br>וזה הזמן להתחדשות</h1><p class="sub">8 מפגשים של גוף, נפש,<br>רוח ונשמה, בקבוצה קטנה</p><div class="facts"><span><i class="dot"></i>ימי רביעי, 14:00 עד 17:00</span><span><i class="dot"></i>נחלאות, ירושלים</span></div><div class="badge">מתחילים ביום רביעי<b>30.12</b></div><div class="name">בהנחיית נורית כליל החורש · כלילא</div></div></div>`,
+ vt:`<div class="c vt"><div class="photo"></div><div class="txt"><span class="eyebrow">מפגשים לנשים · נחלאות</span><h1>החורף איתנו,<br>וזה הזמן להתחדשות</h1><p class="sub">8 מפגשים של גוף, נפש, רוח ונשמה,<br>בקבוצה קטנה ואינטימית</p><div class="facts"><span><i class="dot"></i>ימי רביעי, 14:00 עד 17:00</span><span><i class="dot"></i>נחלאות, ירושלים</span></div><div class="badge">מתחילים ביום רביעי<b>30.12</b></div><div class="name">בהנחיית נורית כליל החורש · כלילא</div></div></div>`,
+ sq2:`<div class="c sq"><div class="photo"></div><div class="txt" style="top:64px"><span class="eyebrow">מפגשים לנשים · ירושלים</span><h1 style="font-size:66px;margin-bottom:16px">החורף איתנו,<br>וזה הזמן להתחדשות</h1><p class="sub" style="margin-bottom:26px">8 מפגשים של גוף, נפש,<br>רוח ונשמה, בקבוצה קטנה</p><div class="olbl">שתי קבוצות לבחירה:</div><div class="opts"><div class="opt"><div class="w"><b>ימי רביעי 14:00 עד 17:00</b><span>נחלאות, ירושלים</span></div><div class="st"><small>מתחילים</small>30.12</div></div><div class="opt"><div class="w"><b>ימי שני 09:00 עד 12:00</b><span>הגבעה הצרפתית, ירושלים</span></div><div class="st"><small>מתחילים</small>04.01</div></div></div><div class="name" style="margin-top:26px">בהנחיית נורית כליל החורש · כלילא</div></div></div>`,
+ vt2:`<div class="c vt"><div class="photo"></div><div class="txt"><span class="eyebrow">מפגשים לנשים · ירושלים</span><h1>החורף איתנו,<br>וזה הזמן להתחדשות</h1><p class="sub">8 מפגשים של גוף, נפש, רוח ונשמה,<br>בקבוצה קטנה ואינטימית</p><div class="olbl">שתי קבוצות לבחירה:</div><div class="opts"><div class="opt"><div class="w"><b>ימי רביעי 14:00 עד 17:00</b><span>נחלאות, ירושלים</span></div><div class="st"><small>מתחילים</small>30.12</div></div><div class="opt"><div class="w"><b>ימי שני 09:00 עד 12:00</b><span>הגבעה הצרפתית, ירושלים</span></div><div class="st"><small>מתחילים</small>04.01</div></div></div><div class="name">בהנחיית נורית כליל החורש · כלילא</div></div></div>`,
+ pf:`<div class="c pf"><div class="photo"></div></div>`,
+ cv:`<div class="c cv"><div class="photo"></div><div class="txt"><span class="eyebrow" style="font-size:30px;padding:8px 24px;margin-bottom:24px;align-self:flex-start">כלילא · מתחם לריפוי טבעי</span><h1>נורית כליל החורש</h1><p class="sub" style="font-size:44px;font-weight:700;margin-bottom:14px">טיפול הוליסטי</p><p class="sub">רפואה טבעית ורפואה סינית · 28 שנות ניסיון<br>טיפולים, ייעוץ ומפגשים לנשים</p></div></div>`
+};
+document.getElementById('root').innerHTML=T[f];
+</script></body></html>
